@@ -1,30 +1,30 @@
 class Grein < Formula
   desc "Terminal workspace for branching AI sessions, git worktrees, and shells"
   homepage "https://github.com/rira/grein"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rira/grein/releases/download/v0.6.0/grein-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "fe067144d72f53ae68fc83f8bfa0c64ab6138e750c97e2ac48374362f38124ee"
+      url "https://github.com/rira/grein/releases/download/v0.7.0/grein-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4e0128d53602e6c659d2eb0a297c171b07dac736ca6c1fb5789f350d3b492ae6"
     end
 
     on_intel do
-      url "https://github.com/rira/grein/releases/download/v0.6.0/grein-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b29fdc1fb5f1051d8441f8165a04f62af4e1ce41383e881f34165f07313f8501"
+      url "https://github.com/rira/grein/releases/download/v0.7.0/grein-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "02459c01c1485e18f09dbc2cfc7682083477d1d379da8bdd1ce191964664dd7b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rira/grein/releases/download/v0.6.0/grein-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "661a0bb964d3d85b81e58773e6fc566f400194e386d88eb6f02e338946e57bf0"
+      url "https://github.com/rira/grein/releases/download/v0.7.0/grein-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "086d6432eddc0a32da88d5951cf7e107f936060b28e52b18391dee2d8bce1261"
     end
 
     on_intel do
-      url "https://github.com/rira/grein/releases/download/v0.6.0/grein-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d5b6cb29652142af24f26fae8eca136007d24ba8c036f2cf39e5b5a7d9061111"
+      url "https://github.com/rira/grein/releases/download/v0.7.0/grein-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c8cc03ba730679518ee87672f96b53f0c9801f15fd273deaf6b400079be9aa0b"
     end
   end
 
